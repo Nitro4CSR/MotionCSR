@@ -33,7 +33,7 @@ Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and 
 Twelve built-in themes, each with a light and a dark version (Auto follows your system). Try them in the web demo: the real interface with eight sample cars, where the theme and the light/dark mode sit at the top right. The demo is only a visual showcase; it does not run the optimizer, and its results are made up.
 
 <p align="center">
-  <a href="https://nitro4csr.github.io/MotionCSR-theme-preview/"><img src="docs/theme-preview.svg" alt="Try the web demo" height="52"></a>
+  <a href="https://nitro4csr.github.io/MotionCSR-demo/"><img src="docs/web-demo.svg" alt="Try the web demo" height="52"></a>
 </p>
 
 ## Donate
