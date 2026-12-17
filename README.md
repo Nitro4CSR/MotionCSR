@@ -4,7 +4,7 @@
 
 **A fast, exact CSR2 drag race optimizer with a browser interface.**
 
-Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and the full shift and nitrous pattern for the best time the game's own physics allow.
+Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and the full shift pattern for the best time the game's own physics allow.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/nitro-pink-dark.webp">
