@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/app-icon.svg" alt="Motion CSR app icon" width="96" height="96">
+<img src="docs/app-icon.svg" alt="Motion CSR app icon" width="180" height="96">
 
 # Motion CSR
 
