@@ -1,0 +1,78 @@
+name: Game Parity
+description: Motion CSR shows a value that does not match the game (PP, a race time, a stat, the launch or a shift). The game is the ground truth.
+title: "[Parity] "
+labels: ["game parity"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The game is the ground truth: every value Motion CSR shows must match it exactly. If one does not, report it here with what the game shows.
+        **Never post your Player ID (ZID)** — not in text, screenshots or logs.
+  - type: input
+    id: car
+    attributes:
+      label: Car
+      description: As Motion CSR names it (the car list), plus the in-game name if it differs.
+      placeholder: Blazin Rodz Chevelle 'Doughboy'
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What does not match
+      multiple: true
+      options:
+        - PP
+        - Race time or trap speed
+        - Launch, shifts or nitrous
+        - Car stats (power, weight, grip, gearing …)
+        - Upgrade, fusion or E.C. effects
+        - Tier, stars or prices
+        - Other (describe below)
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: The car's state
+      description: Upgrades and fusions, E.C. level, restoration, tune (final drive, nitrous, tyre pressure). For a race also the goal, race type (casual/competitive), launch (auto/manual), track conditions and Motion CSR's FPS setting.
+      placeholder: ENG6 TUR6 INT6 NIT6 BOD6 TYR6 TRA6, fully fused; E.C. 0; tune 3.10 / 0.95 / 0.60
+    validations:
+      required: true
+  - type: textarea
+    id: game
+    attributes:
+      label: What the game shows
+      description: The value(s) in the game, with a screenshot (or a short video for a race) of the same car in the same state.
+      placeholder: PP 713 in the garage
+    validations:
+      required: true
+  - type: textarea
+    id: motioncsr
+    attributes:
+      label: What Motion CSR shows
+      description: The value(s) in Motion CSR for the same car and state (for a race also the exact time shown under the result). A screenshot is welcome.
+      placeholder: PP 711
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Motion CSR version (Updates row or connection menu), game data version (Simulation settings) and the CSR2 version on your device.
+      placeholder: Motion CSR 1.0.0, game data 6.9.3, CSR2 6.9.0
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Device that ran Motion CSR
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Android
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="52" viewBox="0 0 124 52" role="img" aria-label="Donate with Ko-fi">
+  <title>Donate with Ko-fi</title>
+  <rect width="124" height="52" rx="12" fill="#FF5E5B"/>
+  <g transform="translate(20 14)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M10 17.5 7.6 15.2a1.6 1.6 0 0 1 2.4-2.1 1.6 1.6 0 0 1 2.4 2.1Z" fill="#FFFFFF" stroke-width="1.2"/></g>
+  <text x="56" y="32" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600">Ko-fi</text>
+</svg>

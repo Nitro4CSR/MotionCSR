@@ -1,0 +1,66 @@
+name: Bug
+description: Something does not work as it should (a crash, an error, a wrong display, the launcher, updates, the Android app).
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a value that does not match the game (PP, a race time, a stat), use **Game Parity**; for a result that is not the best, **Search Gap**.
+        **Never post your Player ID (ZID).** Check logs and screenshots for it before attaching them.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include any error message as text, and screenshots if they help.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows (x64)
+        - Windows (ARM64)
+        - Linux (x64)
+        - Linux (ARM64)
+        - macOS (Intel)
+        - macOS (Apple Silicon)
+        - Android (phone/tablet)
+        - Android (emulator)
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Motion CSR version (Updates row or connection menu), update channel, operating system / Android version, browser if the web UI is involved.
+      placeholder: Motion CSR 1.0.0 (Stable), Windows 11, Chrome 131
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The end of launcher.log (in the data folder; Windows `%APPDATA%\.motion_csr`, Linux/macOS `~/.motion_csr`) around the problem. Remove your Player ID if it appears.
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else

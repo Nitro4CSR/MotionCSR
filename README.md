@@ -45,6 +45,7 @@ Motion CSR is free. If it saves you time on the strip, you can support its devel
 <p align="center">
   <a href="https://github.com/sponsors/Nitro4CSR"><img src="docs/donate/github-sponsors.svg" alt="Donate with GitHub Sponsors" height="52"></a>&nbsp;
   <a href="https://buymeacoffee.com/nitro4csr"><img src="docs/donate/buy-me-a-coffee.svg" alt="Donate with Buy Me a Coffee" height="52"></a>&nbsp;
+  <a href="https://ko-fi.com/nitro4csr"><img src="docs/donate/ko-fi.svg" alt="Donate with Ko-fi" height="52"></a>&nbsp;
   <a href="https://www.paypal.com/donate/?hosted_button_id=DBV6888FKQQJ8"><img src="docs/donate/paypal.svg" alt="Donate with PayPal" height="52"></a>
 </p>
 

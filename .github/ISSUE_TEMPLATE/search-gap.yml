@@ -1,0 +1,63 @@
+name: Search Gap
+description: A better result exists than the best one Motion CSR found (a faster time or higher speed for the same car and goal).
+title: "[Search gap] "
+labels: ["search gap"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Motion CSR searches builds, tunes, launches and shift patterns. If you know a better result for the same car, goal and limits, it missed part of the search space; the details of the better run let us find out which part.
+        **Never post your Player ID (ZID).**
+  - type: input
+    id: car
+    attributes:
+      label: Car
+      placeholder: Blazin Rodz Chevelle 'Doughboy'
+    validations:
+      required: true
+  - type: dropdown
+    id: goal
+    attributes:
+      label: Goal
+      options:
+        - 0–60 mph
+        - 0–100 mph
+        - 1/4 mile time
+        - 1/2 mile time
+        - 1/4 mile trap speed
+        - 1/2 mile trap speed
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits you set
+      description: Grant source (crate/event or shop), E.C. level, restoration, launch (auto/manual), race type, track conditions, FPS setting, fixed parts of the build if any.
+    validations:
+      required: true
+  - type: textarea
+    id: motioncsr
+    attributes:
+      label: Motion CSR's best result
+      description: Time (exact value), build, tune, launch and shift pattern, and the search status shown under the result (e.g. "tune proven", "best found").
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: The better result
+      description: Its time and where it comes from (your own race, the community world record spreadsheet, another tool), with as much of its build, tune, launch and shifts as you know. Screenshots or a video help.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Motion CSR version and game data version (Simulation settings).
+      placeholder: Motion CSR 1.0.0, game data 6.9.3
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
