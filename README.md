@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/app-icon.svg" alt="Motion CSR app icon" width="96" height="96">
+
 # Motion CSR
 
 **A fast, exact CSR2 drag race optimizer with a browser interface.**
