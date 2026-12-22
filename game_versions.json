@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "app": "com.naturalmotion.customstreetracer2",
+  "play": {
+    "version": "6.9.2",
+    "version_code": null,
+    "rollout_in_progress": false,
+    "previous_version": null,
+    "last_updated": "2026-12-14T06:37:56Z",
+    "seen": "2026-12-22T16:18:47Z"
+  }
+}
