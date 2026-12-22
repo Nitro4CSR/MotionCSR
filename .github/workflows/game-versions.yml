@@ -1,0 +1,57 @@
+# CSR2's version on Google Play for Motion CSR's game data (2026-12-21): every hour,
+# tools/game_versions/check.py asks Google Play (a staged rollout counts from its start, found with
+# up to ROLLOUT_SAMPLES fresh anonymous accounts) and publishes game_versions.json on the branch
+# game-versions when the version changes.  Motion CSR reads
+# https://raw.githubusercontent.com/Nitro4CSR/MotionCSR/game-versions/game_versions.json
+name: Game versions
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: game-versions
+  cancel-in-progress: false
+permissions:
+  contents: write
+env:
+  # raise it if a rollout is missed (it asks one fresh account at a time, stopping at the first hit)
+  ROLLOUT_SAMPLES: "20"
+  PLAY_SESSION_DIR: ${{ github.workspace }}/.play-session
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The published file
+        run: |
+          mkdir -p published
+          if git fetch --depth 1 origin game-versions 2>/dev/null; then
+            git show FETCH_HEAD:game_versions.json > published/game_versions.json 2>/dev/null || true
+          fi
+      # the Play session (the account that saw a rollout last) from the previous runs
+      - uses: actions/cache@v4
+        with:
+          path: .play-session
+          key: play-session-${{ github.run_id }}
+          restore-keys: play-session-
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "mobile-store-scraper==0.2.0"
+      - name: Ask Google Play
+        run: python tools/game_versions/check.py published/game_versions.json
+      - name: Publish on change
+        run: |
+          cd published
+          [ -f game_versions.json ] || exit 0
+          git init -q -b game-versions
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git fetch -q --depth 1 origin game-versions 2>/dev/null; then
+            git reset -q --soft FETCH_HEAD
+          fi
+          git add game_versions.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -q -m "Google Play: $(python3 -c 'import json;print(json.load(open("game_versions.json"))["play"]["version"])')"
+          git push -q origin HEAD:game-versions
