@@ -8,6 +8,18 @@
 
 Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and the full shift pattern for the best time the game's own physics allow.
 
+<p>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/Nitro4CSR/MotionCSR?include_prereleases&sort=semver&label=release"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/blob/game-versions/game_versions.json"><img alt="CSR2 version on Google Play" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNitro4CSR%2FMotionCSR%2Fgame-versions%2Fgame_versions.json&query=%24.play.version&label=CSR2%20on%20Google%20Play&color=3fb950&logo=googleplay&logoColor=white"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/actions/workflows/game-versions.yml"><img alt="Game version check" src="https://img.shields.io/github/actions/workflow/status/Nitro4CSR/MotionCSR/game-versions.yml?branch=main&label=game%20version%20check"></a>
+  <br>
+  <img alt="Platforms: Windows, Linux, macOS, Android" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android-0078d4">
+  <img alt="CPU: x64 and arm64" src="https://img.shields.io/badge/CPU-x64%20%7C%20arm64-555">
+  <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-dea584?logo=rust&logoColor=white">
+  <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue">
+  <a href="https://github.com/Nitro4CSR/MotionCSR/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Nitro4CSR/MotionCSR?style=flat&logo=github"></a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/nitro-pink-dark.webp">
   <img alt="Motion CSR showing an optimized quarter mile for the Koenigsegg CC850" src="docs/screenshots/nitro-pink-light.webp">
@@ -29,6 +41,9 @@ Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and 
 - **Always current.** Game data (cars, names, pricing, tuning and fusion data) updates itself from the game's own sources, with the previous release kept as a fallback. Cars whose data is still incomplete are marked as such.
 - **Instant repeats.** Results are cached, and cars that race identically share them.
 - **Use it anywhere.** Windows, Linux, macOS (Intel and Apple Silicon) and Android, all from the same Rust engine. Open the interface on your phone over your home network, or script it through the built-in HTTP API.
+
+> [!IMPORTANT]
+> **Optimization time depends on your CPU.** The search runs entirely on the processor (all the cores it may use, no graphics card), so the same run takes longer on fewer or slower cores. On an 8-core desktop (16 threads) a full build search takes from about 15 seconds to a few minutes, depending on the car and the goal; with 4 threads the same searches take about two to two and a half times as long, and phones and older laptops take longer still. The hardware never changes the result: every computer, at any thread count, finds the same result to the last bit. Results that are already cached, yours or those shared through the online cache, come back at once.
 
 ## Themes
 
