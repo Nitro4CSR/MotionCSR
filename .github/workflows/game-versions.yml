@@ -37,7 +37,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install "mobile-store-scraper==0.2.0"
+      - run: pip install "mobile-store-scraper==0.2.0" "UnityPy==1.25.4"
       - name: Ask Google Play
         run: python tools/game_versions/check.py published/game_versions.json
       - name: Publish on change

@@ -9,9 +9,21 @@
 Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and the full shift pattern for the best time the game's own physics allow.
 
 <p>
-  <a href="https://github.com/Nitro4CSR/MotionCSR/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/Nitro4CSR/MotionCSR?include_prereleases&sort=semver&label=release"></a>
-  <a href="https://github.com/Nitro4CSR/MotionCSR/blob/game-versions/game_versions.json"><img alt="CSR2 version on Google Play" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNitro4CSR%2FMotionCSR%2Fgame-versions%2Fgame_versions.json&query=%24.play.version&label=CSR2%20on%20Google%20Play&color=3fb950&logo=googleplay&logoColor=white"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Nitro4CSR/MotionCSR?sort=semver&label=release"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/releases"><img alt="Latest build including nightly" src="https://img.shields.io/github/v/release/Nitro4CSR/MotionCSR?include_prereleases&sort=date&label=latest%20build"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Nitro4CSR/MotionCSR/total?label=downloads"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/releases/latest"><img alt="Release date" src="https://img.shields.io/github/release-date/Nitro4CSR/MotionCSR?label=released"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/commits/main"><img alt="Commits since the latest release" src="https://img.shields.io/github/commits-since/Nitro4CSR/MotionCSR/latest?label=commits%20since%20release"></a>
+  <br>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/Nitro4CSR/MotionCSR/build.yml?branch=main&label=build"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/actions/workflows/nightly.yml"><img alt="Nightly build" src="https://img.shields.io/github/actions/workflow/status/Nitro4CSR/MotionCSR/nightly.yml?branch=main&label=nightly"></a>
   <a href="https://github.com/Nitro4CSR/MotionCSR/actions/workflows/game-versions.yml"><img alt="Game version check" src="https://img.shields.io/github/actions/workflow/status/Nitro4CSR/MotionCSR/game-versions.yml?branch=main&label=game%20version%20check"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Nitro4CSR/MotionCSR"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/Nitro4CSR/MotionCSR"></a>
+  <br>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/blob/game-versions/game_versions.json"><img alt="CSR2 version on Google Play" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNitro4CSR%2FMotionCSR%2Fgame-versions%2Fgame_versions.json&query=%24.play.version&label=CSR2%20on%20Google%20Play&color=3fb950&logo=googleplay&logoColor=white"></a>
+  <a href="https://github.com/Nitro4CSR/MotionCSR/blob/game-versions/game_versions.json"><img alt="Cars in the current game data" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNitro4CSR%2FMotionCSR%2Fgame-versions%2Fgame_versions.json&query=%24.cars.count&label=cars&color=3fb950"></a>
+  <img alt="Searches in the online result cache" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmotion-csr-cache.nitro4csr.workers.dev%2Fv1%2Fstats&query=%24.searches&label=online%20cache&suffix=%20results&color=8250df">
   <br>
   <img alt="Platforms: Windows, Linux, macOS, Android" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android-0078d4">
   <img alt="CPU: x64 and arm64" src="https://img.shields.io/badge/CPU-x64%20%7C%20arm64-555">
