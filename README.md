@@ -33,8 +33,8 @@ Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and 
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/nitro-pink-dark-2026-12-22.webp">
-  <img alt="Motion CSR showing an optimized half mile for the Koenigsegg CC850" src="docs/screenshots/nitro-pink-light-2026-12-22.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/nitro-pink-dark-2026-12-23.webp">
+  <img alt="Motion CSR showing an optimized half mile for the Koenigsegg CC850" src="docs/screenshots/nitro-pink-light-2026-12-23.webp">
 </picture>
 
 <sub>The screenshots follow your GitHub theme: switch GitHub between light and dark to see both.</sub>
