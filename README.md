@@ -28,7 +28,7 @@ Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and 
   <img alt="Platforms: Windows, Linux, macOS, Android" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android-0078d4">
   <img alt="CPU: x64 and arm64" src="https://img.shields.io/badge/CPU-x64%20%7C%20arm64-555">
   <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-dea584?logo=rust&logoColor=white">
-  <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue">
+  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-blue"></a>
   <a href="https://github.com/Nitro4CSR/MotionCSR/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Nitro4CSR/MotionCSR?style=flat&logo=github"></a>
 </p>
 
@@ -40,9 +40,6 @@ Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and 
 <sub>The screenshots follow your GitHub theme: switch GitHub between light and dark to see both.</sub>
 
 </div>
-
-> [!NOTE]
-> The source code is not published yet. This repository will hold it; star or watch it to hear when it lands.
 
 ## What it does
 
@@ -57,6 +54,24 @@ Pick a car and a goal, and Motion CSR finds the build, the tune, the launch and 
 > [!IMPORTANT]
 > **Optimization time depends on your CPU.** The search runs entirely on the processor (all the cores it may use, no graphics card), so the same run takes longer on fewer or slower cores. On an 8-core desktop (16 threads) a full build search takes from about 15 seconds to a few minutes, depending on the car and the goal; with 4 threads the same searches take about two to two and a half times as long, and phones and older laptops take longer still. The hardware never changes the result: every computer, at any thread count, finds the same result to the last bit. Results that are already cached, yours or those shared through the online cache, come back at once.
 
+## Download
+
+Get the file for your system from the [latest release](https://github.com/Nitro4CSR/MotionCSR/releases/latest):
+
+| System | File | Start |
+|---|---|---|
+| Windows 10 / 11 | [`MotionCSR-windows-x64.zip`](https://github.com/Nitro4CSR/MotionCSR/releases/latest/download/MotionCSR-windows-x64.zip) | unpack both programs into one folder, open `MotionCSR.exe` |
+| Windows on ARM | [`MotionCSR-windows-arm64.zip`](https://github.com/Nitro4CSR/MotionCSR/releases/latest/download/MotionCSR-windows-arm64.zip) | the same |
+| Android 10 or newer | [`MotionCSR-android-arm64.apk`](https://github.com/Nitro4CSR/MotionCSR/releases/latest/download/MotionCSR-android-arm64.apk) | allow your browser to install apps, open the file |
+| macOS (Intel, Apple Silicon) | [`MotionCSR-macos.zip`](https://github.com/Nitro4CSR/MotionCSR/releases/latest/download/MotionCSR-macos.zip) | unpack, open **Motion CSR**; the first time allow it in System Settings → Privacy & Security |
+| Linux x64 | [`MotionCSR-linux-x64.tar.gz`](https://github.com/Nitro4CSR/MotionCSR/releases/latest/download/MotionCSR-linux-x64.tar.gz) | unpack, run `./MotionCSR` |
+| Linux ARM64 | [`MotionCSR-linux-arm64.tar.gz`](https://github.com/Nitro4CSR/MotionCSR/releases/latest/download/MotionCSR-linux-arm64.tar.gz) | the same |
+
+The first start downloads the game data and asks for your CSR2 Player ID, which the game's data service requires. It stays on your device and is sent only to that service. After that, the **Documentation** button explains everything.
+
+> [!NOTE]
+> The Windows programs are not signed yet, so SmartScreen or Microsoft Defender may warn about them. Download them only from this page; `SHA256SUMS.txt` in the release lets you check a file, and the full source is here.
+
 ## Themes
 
 Twelve built-in themes, each with a light and a dark version (Auto follows your system). Try them in the web demo: the real interface with eight sample cars, where the theme and the light/dark mode sit at the top right. The demo is only a visual showcase; it does not run the optimizer, and its results are made up.
@@ -64,6 +79,12 @@ Twelve built-in themes, each with a light and a dark version (Auto follows your 
 <p align="center">
   <a href="https://nitro4csr.github.io/MotionCSR-demo/"><img src="docs/web-demo.svg" alt="Try the web demo" height="52"></a>
 </p>
+
+## Source code
+
+The optimizer, the launcher, the interface and the Android app are all in this repository. [DEVELOPMENT.md](DEVELOPMENT.md) explains how to build them, [USAGE.md](USAGE.md) is the complete technical guide with the command line and HTTP API, and [PERFORMANCE.md](PERFORMANCE.md) records how the search got fast. Game data is not included; the programs download it.
+
+Motion CSR is free software under the [GNU General Public License, version 3](LICENSE): you may use, study, share and change it, and versions you share must stay under the same licence with their source.
 
 ## Donate
 
@@ -78,4 +99,4 @@ Motion CSR is free. If it saves you time on the strip, you can support its devel
 
 ## Disclaimer
 
-Motion CSR is an independent fan project. It is not affiliated with, endorsed by or connected to NaturalMotion, Zynga or CSR Racing 2. All game names and data belong to their respective owners.
+Motion CSR is an independent fan project. It is not affiliated with, endorsed by or connected to NaturalMotion, Zynga or CSR Racing 2. All game names, graphics and data belong to their respective owners and are not covered by the licence.

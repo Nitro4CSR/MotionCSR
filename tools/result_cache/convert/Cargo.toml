@@ -1,0 +1,16 @@
+[package]
+name = "convert-result-cache"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+publish = false
+
+# A development tool, not part of the application.
+[workspace]
+
+[dependencies]
+csr2-core = { path = "../../../engine/csr2-core" }
+serde_json = { version = "1.0.151", features = ["float_roundtrip"] }
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,9327 @@
+{
+ "game_version": "6.9.0",
+ "note": "CarMilestoneData schemes defined in event metadata (tools/re/event_milestone_schemes.py)",
+ "sources": {
+  "Legends_v3_Dodge_ChallengerRTLPClassic_1970": "LEGENDSV3",
+  "Legends_v3_BMW_30CSLE9LP_1973": "LEGENDSV3_BMW_30CSLE9LP_1973",
+  "Legends_v3_Chevrolet_NovaSSLPClassic_1970": "LEGENDSV3_CHEVROLET_NOVASSLPCLASSIC_1970",
+  "Legends_v3_Dodge_ViperSR1LPClassic_1995": "LEGENDSV3_DODGE_VIPERSR1LPCLASSIC_1995",
+  "Legends_v3_Ford_EscortMk1RS2000LPClassic_1973": "LEGENDSV3_FORD_ESCORTMK1RS2000LPCLASSIC_1973",
+  "Legends_v3_Ford_MustangSVTCobraRLPClassic_1993": "LEGENDSV3_FORD_MUSTANGSVTCOBRARLPCLASSIC_1993",
+  "Legends_v3_Porsche_911Turbo930LPClassic_1977": "LEGENDSV3_PORSCHE_911TURBO930LPCLASSIC_1977",
+  "LegendsForever_Dodge_ChargerRTLP_1969": "LEGENDSV4",
+  "LegendsForever_Chevrolet_CorvetteC2StingrayLPClassic_1965": "LEGENDSV4_CHEVROLET_CORVETTEC2STINGRAYLPCLASSIC_1965",
+  "LegendsForever_Nissan_SKYLINE2000GTRLPClassic_1972": "LEGENDSV4_NISSAN_SKYLINE2000GTRLPCLASSIC_1972"
+ },
+ "Schemes": [
+  {
+   "SchemeID": "Legends_v3_Dodge_ChallengerRTLPClassic_1970",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 20
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 75
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 200
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 300
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 350
+      },
+      {
+       "AMPType": 2,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 400
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 425
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 500
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 600
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 700
+      },
+      {
+       "AMPType": 2,
+       "Amount": 325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 800
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 850
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 900
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1100
+      },
+      {
+       "AMPType": 2,
+       "Amount": 475
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1200
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1425
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1625
+      },
+      {
+       "AMPType": 2,
+       "Amount": 650
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 875
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 3,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1225
+      },
+      {
+       "AMPType": 3,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1400
+      },
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1525
+      },
+      {
+       "AMPType": 3,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 275
+      },
+      {
+       "AMPType": 4,
+       "Amount": 5
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 36
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 10
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 37,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 350
+      },
+      {
+       "AMPType": 4,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 38,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 39,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 525
+      },
+      {
+       "AMPType": 4,
+       "Amount": 25
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 40,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "SchemeID": "Legends_v3_BMW_30CSLE9LP_1973",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 20
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 75
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 250
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 350
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 550
+      },
+      {
+       "AMPType": 2,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 650
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 850
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 950
+      },
+      {
+       "AMPType": 2,
+       "Amount": 325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1050
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1100
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1200
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1250
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1350
+      },
+      {
+       "AMPType": 2,
+       "Amount": 475
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1450
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1650
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1900
+      },
+      {
+       "AMPType": 2,
+       "Amount": 650
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 875
+      },
+      {
+       "AMPType": 3,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 3,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1225
+      },
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1400
+      },
+      {
+       "AMPType": 3,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1550
+      },
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 275
+      },
+      {
+       "AMPType": 4,
+       "Amount": 10
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 350
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 525
+      },
+      {
+       "AMPType": 4,
+       "Amount": 25
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 12
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "SchemeID": "Legends_v3_Chevrolet_NovaSSLPClassic_1970",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 20
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 75
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 200
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 300
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 350
+      },
+      {
+       "AMPType": 2,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 400
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 425
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 500
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 600
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 700
+      },
+      {
+       "AMPType": 2,
+       "Amount": 325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 800
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 850
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 900
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1100
+      },
+      {
+       "AMPType": 2,
+       "Amount": 475
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1200
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1425
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1625
+      },
+      {
+       "AMPType": 2,
+       "Amount": 650
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 875
+      },
+      {
+       "AMPType": 3,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 3,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1225
+      },
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1400
+      },
+      {
+       "AMPType": 3,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1525
+      },
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 275
+      },
+      {
+       "AMPType": 4,
+       "Amount": 5
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 10
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 36
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 350
+      },
+      {
+       "AMPType": 4,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 37,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 38,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 525
+      },
+      {
+       "AMPType": 4,
+       "Amount": 25
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 39,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "SchemeID": "Legends_v3_Dodge_ViperSR1LPClassic_1995",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 20
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 75
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 350
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 425
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 550
+      },
+      {
+       "AMPType": 2,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 625
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 825
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 950
+      },
+      {
+       "AMPType": 2,
+       "Amount": 325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1025
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1100
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1350
+      },
+      {
+       "AMPType": 2,
+       "Amount": 475
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1425
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1625
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1900
+      },
+      {
+       "AMPType": 2,
+       "Amount": 650
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 875
+      },
+      {
+       "AMPType": 3,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 3,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1225
+      },
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1400
+      },
+      {
+       "AMPType": 3,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1525
+      },
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 275
+      },
+      {
+       "AMPType": 4,
+       "Amount": 5
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 10
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 350
+      },
+      {
+       "AMPType": 4,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 525
+      },
+      {
+       "AMPType": 4,
+       "Amount": 25
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 36
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "SchemeID": "Legends_v3_Ford_EscortMk1RS2000LPClassic_1973",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 20
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 75
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 350
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 425
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 550
+      },
+      {
+       "AMPType": 2,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 625
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 825
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 950
+      },
+      {
+       "AMPType": 2,
+       "Amount": 325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1025
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1100
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1350
+      },
+      {
+       "AMPType": 2,
+       "Amount": 475
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1425
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1625
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1900
+      },
+      {
+       "AMPType": 2,
+       "Amount": 650
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 875
+      },
+      {
+       "AMPType": 3,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 3,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1225
+      },
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1400
+      },
+      {
+       "AMPType": 3,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1525
+      },
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 275
+      },
+      {
+       "AMPType": 4,
+       "Amount": 5
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 10
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 350
+      },
+      {
+       "AMPType": 4,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 36
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 525
+      },
+      {
+       "AMPType": 4,
+       "Amount": 25
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "SchemeID": "Legends_v3_Ford_MustangSVTCobraRLPClassic_1993",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 20
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 75
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 350
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 425
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 550
+      },
+      {
+       "AMPType": 2,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 625
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 825
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 950
+      },
+      {
+       "AMPType": 2,
+       "Amount": 325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1025
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1100
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1225
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1350
+      },
+      {
+       "AMPType": 2,
+       "Amount": 475
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1425
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1625
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1900
+      },
+      {
+       "AMPType": 2,
+       "Amount": 650
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 875
+      },
+      {
+       "AMPType": 3,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 3,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1225
+      },
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1400
+      },
+      {
+       "AMPType": 3,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1525
+      },
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 275
+      },
+      {
+       "AMPType": 4,
+       "Amount": 5
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 10
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 350
+      },
+      {
+       "AMPType": 4,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 525
+      },
+      {
+       "AMPType": 4,
+       "Amount": 25
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 36
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "SchemeID": "Legends_v3_Porsche_911Turbo930LPClassic_1977",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 20
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 75
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 350
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 425
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 550
+      },
+      {
+       "AMPType": 2,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 625
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 825
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 950
+      },
+      {
+       "AMPType": 2,
+       "Amount": 325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1025
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1350
+      },
+      {
+       "AMPType": 2,
+       "Amount": 475
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1425
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1625
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1900
+      },
+      {
+       "AMPType": 2,
+       "Amount": 650
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 875
+      },
+      {
+       "AMPType": 3,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 3,
+       "Amount": 100
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1225
+      },
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1400
+      },
+      {
+       "AMPType": 3,
+       "Amount": 175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1525
+      },
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 275
+      },
+      {
+       "AMPType": 4,
+       "Amount": 5
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 10
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 350
+      },
+      {
+       "AMPType": 4,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 36
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 525
+      },
+      {
+       "AMPType": 4,
+       "Amount": 25
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 700
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "SchemeID": "LegendsForever_Dodge_ChargerRTLP_1969",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 8
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 60
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 90
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 120
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 300
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 600
+      },
+      {
+       "AMPType": 2,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 675
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 825
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 900
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 2,
+       "Amount": 60
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1200
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1350
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      },
+      {
+       "AMPType": 2,
+       "Amount": 90
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1650
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1725
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1800
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2100
+      },
+      {
+       "AMPType": 2,
+       "Amount": 120
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2250
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2400
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 300
+      },
+      {
+       "AMPType": 3,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 525
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 600
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 750
+      },
+      {
+       "AMPType": 3,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 12
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 900
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 37,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 38,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1200
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 39,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 40,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 2250
+      },
+      {
+       "AMPType": 3,
+       "Amount": 60
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 41,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 90
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 42,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 120
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 43,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 44,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 45,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 46,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 47,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 600
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 4,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 48,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 750
+      },
+      {
+       "AMPType": 4,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 12
+       }
+      }
+     ]
+    },
+    {
+     "Level": 49,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 900
+      },
+      {
+       "AMPType": 4,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    },
+    {
+     "Level": 50,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 1200
+      },
+      {
+       "AMPType": 4,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "SchemeID": "LegendsForever_Chevrolet_CorvetteC2StingrayLPClassic_1965",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 20
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 60
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 90
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 120
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 300
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 600
+      },
+      {
+       "AMPType": 2,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 675
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 825
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 900
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 2,
+       "Amount": 60
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1125
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1200
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1350
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      },
+      {
+       "AMPType": 2,
+       "Amount": 90
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1650
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1725
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1800
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2100
+      },
+      {
+       "AMPType": 2,
+       "Amount": 120
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2175
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2250
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2400
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 300
+      },
+      {
+       "AMPType": 3,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 525
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 600
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 750
+      },
+      {
+       "AMPType": 3,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 12
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 900
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 37,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 38,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1200
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 39,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 40,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 2250
+      },
+      {
+       "AMPType": 3,
+       "Amount": 60
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 41,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 90
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 42,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 120
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 43,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 44,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 45,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 46,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 47,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 600
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 48,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 750
+      },
+      {
+       "AMPType": 4,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 12
+       }
+      }
+     ]
+    },
+    {
+     "Level": 49,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 900
+      },
+      {
+       "AMPType": 4,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    },
+    {
+     "Level": 50,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 1200
+      },
+      {
+       "AMPType": 4,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 36
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "SchemeID": "LegendsForever_Nissan_SKYLINE2000GTRLPClassic_1972",
+   "BaseSchemeID": "",
+   "UnlockConditions": [
+    {
+     "Condition": "PlayerRank",
+     "Value": 20
+    },
+    {
+     "Condition": "CarRestorationPercentage",
+     "Value": 100
+    }
+   ],
+   "Milestones": [
+    {
+     "Level": 1,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 2,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 60
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 3,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 90
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 4,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 120
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 5,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 150
+      },
+      {
+       "AMPType": 2,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 1,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 6,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 7,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 300
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 8,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 9,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 10,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 600
+      },
+      {
+       "AMPType": 2,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 11,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 675
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 12,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 750
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 13,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 825
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 14,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 900
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 15,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1050
+      },
+      {
+       "AMPType": 2,
+       "Amount": 60
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 16,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1125
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 17,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1200
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 2,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 18,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1275
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 19,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1350
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 31
+       }
+      }
+     ]
+    },
+    {
+     "Level": 20,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1500
+      },
+      {
+       "AMPType": 2,
+       "Amount": 90
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 21,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1575
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 22,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1650
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 23,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1725
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 24,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 1800
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 25,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2100
+      },
+      {
+       "AMPType": 2,
+       "Amount": 120
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 26,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2175
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 27,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2250
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 28,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2325
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 29,
+     "UnlockCost": [
+      {
+       "AMPType": 1,
+       "Amount": 2400
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 30
+       }
+      }
+     ]
+    },
+    {
+     "Level": 30,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 300
+      },
+      {
+       "AMPType": 3,
+       "Amount": 15
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 31,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 375
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 32,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 33,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 525
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 34,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 600
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 35,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 750
+      },
+      {
+       "AMPType": 3,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 12
+       }
+      }
+     ]
+    },
+    {
+     "Level": 36,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 900
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 37,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1050
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 38,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1200
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 39,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 1500
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 6,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 40,
+     "UnlockCost": [
+      {
+       "AMPType": 2,
+       "Amount": 2250
+      },
+      {
+       "AMPType": 3,
+       "Amount": 60
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 26
+       }
+      }
+     ]
+    },
+    {
+     "Level": 41,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 90
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 42,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 120
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 43,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 150
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 44,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 225
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 28
+       }
+      }
+     ]
+    },
+    {
+     "Level": 45,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 300
+      },
+      {
+       "AMPType": 4,
+       "Amount": 20
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 46,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 450
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 3,
+        "name": "",
+        "rewardType": 13
+       }
+      }
+     ]
+    },
+    {
+     "Level": 47,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 600
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 25
+       }
+      }
+     ]
+    },
+    {
+     "Level": 48,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 750
+      },
+      {
+       "AMPType": 4,
+       "Amount": 30
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 12
+       }
+      }
+     ]
+    },
+    {
+     "Level": 49,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 900
+      },
+      {
+       "AMPType": 4,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": false,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 32
+       }
+      }
+     ]
+    },
+    {
+     "Level": 50,
+     "UnlockCost": [
+      {
+       "AMPType": 3,
+       "Amount": 1200
+      },
+      {
+       "AMPType": 4,
+       "Amount": 50
+      }
+     ],
+     "IsSpecialReward": true,
+     "Rewards": [
+      {
+       "Quantity": 1,
+       "RewardInfo": {
+        "partType": "",
+        "partGrade": 0,
+        "name": "",
+        "rewardType": 36
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

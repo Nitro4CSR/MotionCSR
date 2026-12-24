@@ -1,0 +1,19 @@
+{"car": "Lamborghini_RevueltoSV_2027", "goal": "zero_to_60", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha"}
+{"car": "Audi_RS6AvantGTRewardRecycled_2024", "goal": "zero_to_60", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha", "ec_level": 1}
+{"car": "Chevrolet_CamaroZL1Crew_2017", "goal": "zero_to_60", "stages": {"ENGINE": 0, "TURBO": 0, "INTAKE": 0, "NITROUS": 0, "BODY": 0, "TYRES": 0, "TRANSMISSION": 0}}
+{"car": "Ferrari_California30Reward_2012", "goal": "zero_to_60", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha"}
+{"car": "Honda_NSXRewardRecycled_2017", "goal": "zero_to_60", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha", "ec_level": 1}
+{"car": "Lexus_LFAGold_2011", "goal": "zero_to_60", "stages": {"ENGINE": 0, "TURBO": 0, "INTAKE": 0, "NITROUS": 0, "BODY": 0, "TYRES": 0, "TRANSMISSION": 0}}
+{"car": "Nissan_GTR50RewardRecycled_2020", "goal": "zero_to_60", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha"}
+{"car": "Porsche_918SpyderMartini_2015", "goal": "zero_to_60", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha", "ec_level": 1}
+{"car": "Lamborghini_RevueltoSV_2027", "goal": "quarter_mile", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha"}
+{"car": "AstonMartin_DBSSuperleggeraReward_2019", "goal": "quarter_mile", "stages": {"ENGINE": 0, "TURBO": 0, "INTAKE": 0, "NITROUS": 0, "BODY": 0, "TYRES": 0, "TRANSMISSION": 0}}
+{"car": "Audi_RS6AvantGTRewardRecycled_2024", "goal": "quarter_mile", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha", "ec_level": 1}
+{"car": "Bentley_ContinentalGTRewardRecycled_2018", "goal": "quarter_mile", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha"}
+{"car": "Chevrolet_CamaroZL1Crew_2017", "goal": "quarter_mile", "stages": {"ENGINE": 0, "TURBO": 0, "INTAKE": 0, "NITROUS": 0, "BODY": 0, "TYRES": 0, "TRANSMISSION": 0}}
+{"car": "Dodge_ChallengerRTLPClassic_1970", "goal": "quarter_mile", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha", "ec_level": 1}
+{"car": "Lamborghini_RevueltoSV_2027", "goal": "half_mile", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "shop"}
+{"car": "AstonMartin_DBS770UltimateRewardRecycled_2023", "goal": "half_mile", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "shop"}
+{"car": "Audi_RS3SportbackReward_2023", "goal": "half_mile", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "shop"}
+{"car": "Lamborghini_RevueltoSV_2027", "goal": "quarter_speed_trap", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha"}
+{"car": "Audi_RS6AvantGTRewardRecycled_2024", "goal": "quarter_speed_trap", "stages": {"ENGINE": 5, "TURBO": 5, "INTAKE": 5, "NITROUS": 5, "BODY": 5, "TYRES": 5, "TRANSMISSION": 5}, "acquisition": "gacha", "ec_level": 1}

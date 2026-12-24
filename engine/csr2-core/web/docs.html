@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion CSR documentation</title>
+<meta name="color-scheme" content="light dark">
+<meta name="darkreader-lock">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" id="favicon">
+<style>
+/* The documentation (web/docs/*.md and API.md): one page at a time, rendered in the web view's theme
+   (motion_csr_theme.json via /api/theme and the preset / mode chosen in the web view). The Markdown
+   is rendered here, with no outside library: the pages work offline and on the local network. The raw
+   text of a page is at /docs/<page>.md. */
+:root{
+  --bg:#fafafa;--bg2:#ffffff;--panel:#ffffff;--panel2:#f4f4f5;--line:rgba(23,23,23,.09);--text:#171717;--muted:#525252;
+  --accent:#ff00ff;--accent-ink:#141415;--accent-soft:rgba(255,0,255,.10);--chip:#efeff1;
+  --radius:12px;--font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"Cascadia Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-mode="light"]){
+  --bg:#141415;--bg2:#0f0f10;--panel:#19191b;--panel2:#232325;--line:rgba(237,237,237,.08);--text:#ededed;--muted:#a1a1a6;
+  --accent:#ff00ff;--accent-ink:#141415;--accent-soft:rgba(255,0,255,.12);--chip:#232325;
+}}
+:root[data-mode="dark"]{
+  --bg:#141415;--bg2:#0f0f10;--panel:#19191b;--panel2:#232325;--line:rgba(237,237,237,.08);--text:#ededed;--muted:#a1a1a6;
+  --accent:#ff00ff;--accent-ink:#141415;--accent-soft:rgba(255,0,255,.12);--chip:#232325;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-padding-top:72px}
+body{margin:0;color:var(--text);background:var(--bg);font:15px/24px var(--font);-webkit-font-smoothing:antialiased}
+header{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 24px;background:var(--bg2);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:600}
+.brand svg{width:28px;height:28px;flex:none}
+header .sub{color:var(--muted);font-size:14px}
+header .raw{margin-left:auto;font-size:13px;color:var(--muted)}
+.wrap{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding:24px;align-items:start}
+nav{position:sticky;top:80px;max-height:calc(100vh - 96px);overflow-y:auto;font-size:13px;line-height:20px}
+nav .t{color:var(--muted);margin-bottom:8px}
+nav a{display:block;padding:4px 8px;border-radius:6px;color:var(--text);text-decoration:none}
+nav a:hover{background:var(--panel2)}
+nav a.sub{padding-left:20px;color:var(--muted)}
+nav .t{margin:0 0 8px 8px}
+#pages{margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+#pages a.on{background:var(--accent-soft);font-weight:600}
+blockquote{margin:0 0 16px;padding:12px 16px;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;background:var(--accent-soft)}
+blockquote p:last-child{margin:0}
+.pager{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}
+article{min-width:0;max-width:1040px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px 32px 32px}
+h1,h2,h3,h4{line-height:1.25;font-weight:600;margin:32px 0 12px}
+h1{font-size:26px;margin-top:4px}
+h2{font-size:20px;padding-top:24px;border-top:1px solid var(--line)}
+h3{font-size:16px}
+p{margin:0 0 12px}
+a{color:var(--accent)}
+ul,ol{margin:0 0 12px;padding-left:24px}
+li{margin:4px 0}
+li>ul,li>ol{margin:4px 0 0}
+code{font:13px/20px var(--mono);background:var(--chip);border-radius:4px;padding:1px 5px;overflow-wrap:anywhere}
+pre{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:12px 16px;overflow-x:auto;margin:0 0 16px}
+pre code{background:none;padding:0;overflow-wrap:normal;white-space:pre}
+.tbl{overflow-x:auto;margin:0 0 16px}
+table{border-collapse:collapse;font-size:14px;line-height:20px;min-width:100%}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--panel2)}
+td code,th code{overflow-wrap:normal}
+body[data-page="api"] td:first-child,body[data-page="api"] td:nth-child(2){white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+strong{font-weight:600}
+.err{color:var(--muted)}
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);padding:16px}nav{position:static;max-height:none;min-width:0}#toc{display:none}#pages{display:flex;gap:4px;overflow-x:auto;margin:0;padding:0;border:0}#pages .t{display:none}#pages a{white-space:nowrap;border:1px solid var(--line);background:var(--panel)}article{padding:16px}.wrap{gap:16px}}
+@media (max-width:640px){header{padding:8px 16px}header .sub{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="/" title="Back to Motion CSR"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="var(--accent)"/><path d="M14 22V10l5 7 5-7v12" fill="none" stroke="var(--accent-ink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 13h4M7 16.5h5M8 20h3" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" opacity=".85"/></svg>Motion CSR</a>
+  <span class="sub">Documentation</span>
+  <a class="raw" id="raw" href="/docs/guide.md">Markdown source</a>
+</header>
+<div class="wrap">
+  <nav><div id="pages" aria-label="Pages"></div><div id="toc" aria-label="On this page"></div></nav>
+  <article id="doc"><p class="err">Loading…</p></article>
+</div>
+<script>
+"use strict";
+/* ---------------- pages ---------------- */
+const PAGES=[["guide","Usage guide"],["results","Reading a result"],["performance","Speed & performance"],["help","Help & questions"],["api","HTTP API"]];
+/* where things are (the web demo's build replaces this line) */
+const AT={page:id=>"/docs/"+id,md:id=>"/docs/"+id+".md",theme:async()=>(await fetch("/api/theme")).json(),now:()=>/^\/api(\/|$)/.test(location.pathname)?"api":location.pathname.split("/")[2]};
+const PAGE=(p=>PAGES.some(([id])=>id===p)?p:"guide")(AT.now());
+/* ---------------- theme: the web view's choice (localStorage csr2.preset / csr2.mode) ---------------- */
+const VARMAP={bg:"--bg",bg2:"--bg2",panel:"--panel",panel2:"--panel2",line:"--line",text:"--text",muted:"--muted",accent:"--accent",accent_ink:"--accent-ink",accent_soft:"--accent-soft",chip:"--chip"};
+const stored=k=>{try{const v=localStorage.getItem("csr2."+k);return v===null?null:JSON.parse(v)}catch(e){return null}};
+const darkMQ=matchMedia("(prefers-color-scheme: dark)");
+let THEME=null;
+function applyTheme(){
+  const f=THEME;if(!f||!f.presets)return;
+  const want=stored("preset"),name=(want&&f.presets[want])?want:(f.presets[f.active]?f.active:Object.keys(f.presets)[0]);
+  const p=f.presets[name];if(!p)return;const mode=stored("mode")||f.mode||"auto";
+  const dark=mode==="dark"||(mode==="auto"&&darkMQ.matches);
+  const pal=(dark?p.dark:p.light)||{},root=document.documentElement;
+  root.dataset.mode=dark?"dark":"light";root.style.colorScheme=dark?"dark":"light";
+  for(const[k,v]of Object.entries(VARMAP)){if(pal[k])root.style.setProperty(v,pal[k]);else root.style.removeProperty(v)}
+  if(p.font)root.style.setProperty("--font",p.font);if(p.radius!=null)root.style.setProperty("--radius",p.radius+"px");
+  const cs=getComputedStyle(root),tile=cs.getPropertyValue("--accent").trim(),ink=cs.getPropertyValue("--accent-ink").trim();
+  if(tile)document.getElementById("favicon").href="data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect x="1" y="1" width="30" height="30" rx="8" fill="${tile}"/><path d="M14 22V10l5 7 5-7v12" fill="none" stroke="${ink}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 13h4M7 16.5h5M8 20h3" stroke="${ink}" stroke-width="2" stroke-linecap="round" opacity=".85"/></svg>`);
+}
+darkMQ.addEventListener&&darkMQ.addEventListener("change",applyTheme);
+addEventListener("storage",e=>{if(e.key==="csr2.preset"||e.key==="csr2.mode")applyTheme()});
+
+/* ---------------- Markdown (the subset the pages use) ---------------- */
+/* headings, paragraphs, quotes, nested bullet and numbered lists with continuation lines, fenced code,
+   tables, inline code, bold, italic and links. Text is escaped before any markup is added. */
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+function inline(s){
+  /* code spans first, as placeholders, so emphasis and links may wrap them */
+  const codes=[];
+  let t=s.replace(/(`+)([\s\S]*?[^`])\1(?!`)/g,(m,q,c)=>{codes.push("<code>"+esc(c.trim())+"</code>");return "\u0000"+(codes.length-1)+"\u0000"});
+  t=esc(t);
+  t=t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,txt,url)=>{
+    let u=url.replace(/&amp;/g,"&");
+    /* another page: results.md#phases */
+    const pg=u.match(/^([a-z]+)\.md(#[\w-]*)?$/);if(pg&&PAGES.some(([id])=>id===pg[1]))return `<a href="${esc(AT.page(pg[1])+(pg[2]||""))}">${txt}</a>`;
+    if(!/^(https?:|\/|#|mailto:)/i.test(u)&&!/^[\w.\-\/]+(#[\w-]*)?$/.test(u))return m;
+    const ext=/^https?:/i.test(u);
+    return `<a href="${esc(u)}"${ext?' target="_blank" rel="noopener noreferrer"':""}>${txt}</a>`});
+  t=t.replace(/\*\*([^*]+?)\*\*/g,"<strong>$1</strong>");
+  t=t.replace(/(^|[^\w*])\*([^\s*][^*]*?)\*(?![\w*])/g,"$1<em>$2</em>");
+  t=t.replace(/(^|[^\w])_([^\s_][^_]*?)_(?![\w])/g,"$1<em>$2</em>");
+  return t.replace(/\u0000(\d+)\u0000/g,(m,k)=>codes[+k]);
+}
+const slug=s=>s.toLowerCase().replace(/<[^>]+>/g,"").replace(/&[a-z]+;/g,"").replace(/[^\w\s-]/g,"").trim().replace(/\s+/g,"-");
+const indentOf=l=>l.match(/^ */)[0].length;
+const LIST=/^( *)([*+-]|\d+[.)])\s+(.*)$/;
+function render(md){
+  const lines=md.replace(/\r\n?/g,"\n").replace(/\t/g,"    ").split("\n");
+  const out=[],toc=[],used={};
+  let i=0;
+  const isBlank=l=>!l.trim();
+  const fence=l=>/^ *```/.test(l);
+  const isTable=k=>/^ *\|/.test(lines[k]||"")&&/^ *\|?[\s:|-]+\|[\s:|-]*$/.test(lines[k+1]||"")&&/-/.test(lines[k+1]||"");
+  const cells=l=>l.trim().replace(/^\||\|$/g,"").split(/(?<!\\)\|/).map(c=>c.trim().replace(/\\\|/g,"|"));
+  function block(stop){ /* one block starting at i; returns html */
+    const l=lines[i];
+    if(fence(l)){const lang=l.trim().slice(3).trim(),ind=indentOf(l),body=[];i++;
+      while(i<lines.length&&!fence(lines[i]))body.push(lines[i++].slice(Math.min(ind,indentOf(lines[i-1]))));i++;
+      return `<pre><code${lang?` class="lang-${esc(lang)}"`:""}>${esc(body.join("\n"))}</code></pre>`}
+    const h=l.match(/^(#{1,6})\s+(.*?)\s*#*\s*$/);
+    if(h){i++;const n=h[1].length,html=inline(h[2]);let id=slug(html)||"section";if(used[id])id+="-"+(++used[id]);else used[id]=1;
+      if(n<=3)toc.push({n,id,text:html.replace(/<[^>]+>/g,"")});return `<h${n} id="${id}">${html}</h${n}>`}
+    if(isTable(i)){const head=cells(lines[i]);const al=cells(lines[i+1]).map(c=>/^:-+:$/.test(c)?"center":/-+:$/.test(c)?"right":"");i+=2;const rows=[];
+      while(i<lines.length&&/^ *\|/.test(lines[i]))rows.push(cells(lines[i++]));
+      const td=(t,c,k)=>`<${t}${al[k]?` style="text-align:${al[k]}"`:""}>${inline(c)}</${t}>`;
+      return `<div class="tbl"><table><thead><tr>${head.map((c,k)=>td("th",c,k)).join("")}</tr></thead><tbody>${rows.map(r=>"<tr>"+head.map((_,k)=>td("td",r[k]||"",k)).join("")+"</tr>").join("")}</tbody></table></div>`}
+    if(LIST.test(l))return list(indentOf(l));
+    if(/^>/.test(l)){const q=[];while(i<lines.length&&/^>/.test(lines[i]))q.push(lines[i++].replace(/^> ?/,""));
+      return "<blockquote>"+q.join("\n").split(/\n\s*\n/).map(p=>"<p>"+inline(p.replace(/\n/g," "))+"</p>").join("")+"</blockquote>"}
+    const para=[];
+    while(i<lines.length&&!isBlank(lines[i])&&!fence(lines[i])&&!/^(#{1,6}\s|>)/.test(lines[i])&&!LIST.test(lines[i])&&!isTable(i)&&!(stop&&stop(lines[i])))para.push(lines[i++].trim());
+    if(!para.length){i++;return ""}
+    return "<p>"+inline(para.join(" "))+"</p>";
+  }
+  function list(base){
+    const ordered=/\d/.test(lines[i].match(LIST)[2]);const items=[];
+    while(i<lines.length){
+      const m=lines[i].match(LIST);
+      if(!m||m[1].length!==base||/\d/.test(m[2])!==ordered)break;
+      let text=[m[3]],kids=[];i++;
+      while(i<lines.length){
+        const l=lines[i];
+        if(isBlank(l)){ /* a blank line ends the item unless the next line still belongs to it */
+          const nx=lines[i+1];if(nx!==undefined&&!isBlank(nx)&&indentOf(nx)>base){i++;continue}break}
+        const lm=l.match(LIST);
+        if(lm){if(lm[1].length>base){kids.push(list(lm[1].length));continue}break}
+        if(indentOf(l)>base&&fence(l)){kids.push(block());continue}
+        if(indentOf(l)>base||!kids.length){if(indentOf(l)<=base&&(fence(l)||/^#{1,6}\s/.test(l)||isTable(i)))break;
+          if(kids.length)kids.push("<p>"+inline(l.trim())+"</p>");else text.push(l.trim());i++;continue}
+        break;
+      }
+      items.push("<li>"+inline(text.join(" "))+kids.join("")+"</li>");
+    }
+    return ordered?`<ol>${items.join("")}</ol>`:`<ul>${items.join("")}</ul>`;
+  }
+  while(i<lines.length){if(isBlank(lines[i])){i++;continue}out.push(block())}
+  return {html:out.join("\n"),toc};
+}
+
+(async function(){
+  document.body.dataset.page=PAGE;document.getElementById("raw").href=AT.md(PAGE);
+  document.getElementById("pages").innerHTML='<div class="t">Documentation</div>'+PAGES.map(([id,t])=>`<a href="${esc(AT.page(id))}"${id===PAGE?' class="on" aria-current="page"':""}>${esc(t)}</a>`).join("");
+  try{THEME=await AT.theme();applyTheme()}catch(e){}
+  let md;
+  try{const r=await fetch(AT.md(PAGE));if(!r.ok)throw new Error("HTTP "+r.status);md=await r.text()}
+  catch(e){document.getElementById("doc").innerHTML=`<p class="err">This page could not be loaded (${esc(String(e.message||e))}).</p>`;return}
+  const {html,toc}=render(md);
+  const k=PAGES.findIndex(([id])=>id===PAGE),step=(n,l,r)=>PAGES[n]?`<a href="${esc(AT.page(PAGES[n][0]))}">${l}${esc(PAGES[n][1])}${r}</a>`:"<span></span>";
+  document.getElementById("doc").innerHTML=html+`<div class="pager">${step(k-1,"← ","")}${step(k+1,""," →")}</div>`;
+  const nav=document.getElementById("toc");
+  if(toc.length>1){nav.innerHTML='<div class="t">On this page</div>'+toc.filter(t=>t.n>1).map(t=>`<a href="#${t.id}"${t.n>2?' class="sub"':""}>${esc(t.text)}</a>`).join("")}
+  const h1=toc.find(t=>t.n===1);if(h1)document.title=h1.text+" – Motion CSR";
+  if(location.hash){const el=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(el)el.scrollIntoView()}
+})();
+</script>
+</body>
+</html>

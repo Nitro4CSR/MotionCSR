@@ -1,0 +1,200 @@
+[
+ {
+  "alias": "com.nitro4csr.motioncsr.IconDefault",
+  "tile": "#19191b",
+  "ink": "#ffffff",
+  "preset": "",
+  "mode": "",
+  "default": true,
+  "neutral": true
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconNitroPinkLight",
+  "tile": "#ff00ff",
+  "ink": "#141415",
+  "preset": "nitro-pink",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconAmbitiousBlueLight",
+  "tile": "#12273f",
+  "ink": "#ffffff",
+  "preset": "ambitious-blue",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconAmbitiousBlueDark",
+  "tile": "#2f67a6",
+  "ink": "#ffffff",
+  "preset": "ambitious-blue",
+  "mode": "dark",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconBonkRedLight",
+  "tile": "#d0021f",
+  "ink": "#ffffff",
+  "preset": "bonk-red",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconRaceGoldLight",
+  "tile": "#9e9500",
+  "ink": "#141415",
+  "preset": "race-gold",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconRaceGoldDark",
+  "tile": "#fff100",
+  "ink": "#141415",
+  "preset": "race-gold",
+  "mode": "dark",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconMonochromeLight",
+  "tile": "#141418",
+  "ink": "#f8f8fa",
+  "preset": "monochrome",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconMonochromeDark",
+  "tile": "#f8f8fa",
+  "ink": "#141418",
+  "preset": "monochrome",
+  "mode": "dark",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconFeepsTurquoiseLight",
+  "tile": "#2da48f",
+  "ink": "#141415",
+  "preset": "feeps-turquoise",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconFeepsTurquoiseDark",
+  "tile": "#d7f4ef",
+  "ink": "#141415",
+  "preset": "feeps-turquoise",
+  "mode": "dark",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconCrowBlackLight",
+  "tile": "#535255",
+  "ink": "#ffffff",
+  "preset": "crow-black",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconCrowBlackDark",
+  "tile": "#67666a",
+  "ink": "#ffffff",
+  "preset": "crow-black",
+  "mode": "dark",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconCaramelOrangeLight",
+  "tile": "#ff4e0b",
+  "ink": "#141415",
+  "preset": "caramel-orange",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconHazardGreenLight",
+  "tile": "#30a700",
+  "ink": "#141415",
+  "preset": "hazard-green",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconHazardGreenDark",
+  "tile": "#46f400",
+  "ink": "#141415",
+  "preset": "hazard-green",
+  "mode": "dark",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconSlowBrownLight",
+  "tile": "#3f2d02",
+  "ink": "#ffffff",
+  "preset": "slow-brown",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconSlowBrownDark",
+  "tile": "#845e04",
+  "ink": "#ffffff",
+  "preset": "slow-brown",
+  "mode": "dark",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconChromeVioletLight",
+  "tile": "#5f2cff",
+  "ink": "#ffffff",
+  "preset": "chrome-violet",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconChromeVioletDark",
+  "tile": "#7a52ff",
+  "ink": "#ffffff",
+  "preset": "chrome-violet",
+  "mode": "dark",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconToxicVioletLight",
+  "tile": "#3d007a",
+  "ink": "#ffffff",
+  "preset": "toxic-violet",
+  "mode": "light",
+  "default": false,
+  "neutral": false
+ },
+ {
+  "alias": "com.nitro4csr.motioncsr.IconToxicVioletDark",
+  "tile": "#8b3dfc",
+  "ink": "#ffffff",
+  "preset": "toxic-violet",
+  "mode": "dark",
+  "default": false,
+  "neutral": false
+ }
+]

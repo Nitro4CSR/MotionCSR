@@ -1,0 +1,18 @@
+[workspace]
+resolver = "3"
+members = ["csr2-core"]
+
+[workspace.package]
+edition = "2024"
+license = "GPL-3.0-only"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = false
+strip = true
+
+[profile.bench]
+inherits = "release"
+

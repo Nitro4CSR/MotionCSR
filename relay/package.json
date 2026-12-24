@@ -1,0 +1,14 @@
+{
+  "name": "motion-csr-cache-relay",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Online result cache relay of Motion CSR (Cloudflare Workers + D1)",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "test": "node test/relay.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

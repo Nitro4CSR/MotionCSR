@@ -1,0 +1,74 @@
+# A nightly build for every push to main (2026-12-20): the version is automatic
+# (tools/release/version.sh nightly: the next patch version and the number of commits since the
+# last release, e.g. 1.2.4-nightly.5), published as a pre-release.  Motion CSR on the Nightly
+# channel offers it.  The newest KEEP nightlies are kept; older ones and their tags are deleted.
+name: Nightly
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+permissions:
+  contents: read
+env:
+  KEEP: 10
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # empty when this commit is a release already, or its nightly exists (a re-run)
+      - id: v
+        run: |
+          v=$(sh tools/release/version.sh nightly)
+          if [ -n "$v" ] && git ls-remote --exit-code --tags origin "refs/tags/v$v" >/dev/null; then
+            echo "v$v exists already"
+            v=
+          fi
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: version
+    if: needs.version.outputs.version != ''
+    uses: ./.github/workflows/package.yml
+    with:
+      version: ${{ needs.version.outputs.version }}
+    secrets: inherit
+
+  publish:
+    needs: [version, build]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-files
+          path: files
+      - name: Publish the pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          sh tools/release/notes.sh nightly "$VERSION" > notes.md
+          gh release create "v$VERSION" files/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Motion CSR $VERSION" --notes-file notes.md --prerelease --latest=false
+      - name: Delete old nightlies
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 200 --json tagName,isPrerelease,createdAt \
+            --jq '[.[] | select(.isPrerelease and (.tagName | test("-nightly\\.")))] | sort_by(.createdAt) | reverse | .[(env.KEEP | tonumber):] | .[].tagName' |
+          while read -r tag; do
+            echo "deleting $tag"
+            gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes
+          done

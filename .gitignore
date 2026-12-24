@@ -1,0 +1,61 @@
+# Compiler output and local executables
+/MotionCSR.exe
+/optimize.exe
+/MotionCSR
+/optimize
+/engine/target/
+/Motion CSR.exe
+/csr2-optimize.exe
+/motion-csr
+/csr2-optimize
+/MotionCSR-macos
+/optimize-macos
+/MotionCSR_macos.zip
+*.pdb
+
+# Recreated on first launch / optimization
+/motion_csr.json
+/motion_csr_theme.json
+/motion_csr_theme.v1.json
+/motion_csr_ui.json
+/cache/
+/history/
+*.log
+
+# Downloaded source bundles, update bookkeeping and rollback copies
+/data/assets/*.ASTC
+/data/assets/asset_state.json
+/data/assets/backup/
+/data/assets/metadata-stage/
+/archive/backups/
+*.tmp
+
+# Local editor / operating-system files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Android app: build_motion_csr_android.bat / android_test.bat
+/engine/target-android/
+/tools/android/
+/android/build/
+/android/MotionCSR*.apk
+/android/MotionCSR*.apk.idsig
+/android/debug.keystore
+/android/bench_reference_pc.jsonl
+/android/bench_results_phone.jsonl
+/android/bench_compare_phone.txt
+/android/api_result_phone.json
+/android/api_reference_pc.json
+
+# Result cache conversion tool (tools/result_cache)
+/tools/result_cache/convert/Cargo.lock
+/tools/result_cache/convert/target/
+
+# Online result cache: relay development files and the audit tool's lock file
+/relay/node_modules/
+/relay/.wrangler/
+/relay/.dev.vars
+/tools/online_cache/audit/Cargo.lock
+/tools/online_cache/audit/target/

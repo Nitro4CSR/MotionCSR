@@ -1,0 +1,104 @@
+{
+    "TrackConditionDebuffStatsConfig": {
+        "debuff_rain_1": {
+            "MaximumTotalForcePenalty": 15,
+            "initialDebuffStats": {
+                "forcePenalty": 0.05,
+                "duration": 2.0,
+                "variancePercent": 0.1
+            },
+            "persistentDebuffStats": {
+                "forcePenalty": 0.15
+            },
+            "endDebuffStats": {
+            },
+            "shiftAndDialStats": {
+                "whiteZoneWidthMultiplier": 1.5,
+                "zoneStartOffsetInWhiteZone": 0.45,
+                "perfectShiftRPMMultiplier": 0.95,
+                "optimalLaunchRPMMultiplier": 0.8,
+                "rpmMultiplierGearCount": 2
+            }
+        },
+        "debuff_rain_2": {
+            "MaximumTotalForcePenalty": 30,
+            "initialDebuffStats": {
+                "forcePenalty": 0.1,
+                "duration": 2.0,
+                "variancePercent": 0
+            },
+            "persistentDebuffStats": {
+                "forcePenalty": 0.3
+            },
+            "endDebuffStats": {
+            },
+            "shiftAndDialStats": {
+                "whiteZoneWidthMultiplier": 1,
+                "zoneStartOffsetInWhiteZone": 0.4,
+                "perfectShiftRPMMultiplier": 0.95,
+                "optimalLaunchRPMMultiplier": 0.8,
+                "rpmMultiplierGearCount": 3
+            }
+        },
+        "debuff_rain_3": {
+            "MaximumTotalForcePenalty": 45,
+            "initialDebuffStats": {
+                "forcePenalty": 0.15,
+                "duration": 2.0,
+                "variancePercent": 0.1
+            },
+            "persistentDebuffStats": {
+                "forcePenalty": 0.45
+            },
+            "endDebuffStats": {
+            },
+            "shiftAndDialStats": {
+                "whiteZoneWidthMultiplier": 1,
+                "zoneStartOffsetInWhiteZone": 0.35,
+                "perfectShiftRPMMultiplier": 0.95,
+                "optimalLaunchRPMMultiplier": 0.8,
+                "rpmMultiplierGearCount": 2
+            }
+        },
+        "debuff_rain_4": {
+            "MaximumTotalForcePenalty": 60,
+            "initialDebuffStats": {
+                "forcePenalty": 0.2,
+                "duration": 2.0,
+                "variancePercent": 0.1
+            },
+            "persistentDebuffStats": {
+                "forcePenalty": 0.6
+            },
+            "endDebuffStats": {
+            },
+            "shiftAndDialStats": {
+                "whiteZoneWidthMultiplier": 1.5,
+                "zoneStartOffsetInWhiteZone": 0.3,
+                "perfectShiftRPMMultiplier": 0.95,
+                "optimalLaunchRPMMultiplier": 0.8,
+                "rpmMultiplierGearCount": 2
+            }
+        },
+        "debuff_rain_5": {
+            "MaximumTotalForcePenalty": 75,
+            "initialDebuffStats": {
+                "forcePenalty": 0.25,
+                "duration": 2.0,
+                "variancePercent": 0.1
+            },
+            "persistentDebuffStats": {
+                "forcePenalty": 0.75 
+            },
+            "endDebuffStats": {
+            },
+            "shiftAndDialStats": {
+                "whiteZoneWidthMultiplier": 1.5,
+                "zoneStartOffsetInWhiteZone": 0.3,
+                "perfectShiftRPMMultiplier": 0.95,
+                "optimalLaunchRPMMultiplier": 0.8,
+                "rpmMultiplierGearCount": 2
+            }
+        }
+    }
+}

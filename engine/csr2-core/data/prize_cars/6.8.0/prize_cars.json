@@ -1,0 +1,27 @@
+{
+ "_source": "CSR2 6.8.0 bundled metadata: CareerRaceEvents Tier1-5 WinACarEvent opponent car (crew-boss prize) and ECBConfig ChapterSettings HSCECBCars (Elite Crew Battle high-stakes cars); both are given with eCarSource High_Stakes (BoostNitrous.AwardBossCar), which CarGarageInstance.IsSuperRare counts as super rare",
+ "crew_boss_prizes": [
+  "Toyota_86Boss_2014",
+  "MercedesBenz_CLA45AMGShootingBrakeBoss_2015",
+  "Ford_MustangGTPremiumBoss_2015",
+  "Jaguar_Project7Boss_2016",
+  "Koenigsegg_AgeraR_2013"
+ ],
+ "ecb_high_stakes": [
+  "Honda_Civic15VTECCrew_1994",
+  "Landrover_RangeRoverEvoqueCoupeCrew_2016",
+  "BMW_LBM4CoupeCrew_2014",
+  "Nissan_GTRNismoCrew_2017",
+  "GTA_SpanoCrew_2015",
+  "Volkswagen_GolfGTICrew_1982",
+  "Lotus_Exige360CupCrew_2016",
+  "Nissan_SilviaS15Crew_1999",
+  "Chevrolet_CamaroZL1Crew_2017",
+  "Porsche_911GT3RSCrew_2016",
+  "Ford_FocusSTCrew_2014",
+  "AlfaRomeo_4CCoupeCrew_2013",
+  "Chevrolet_AlphaSixCamaroSSCrew_2016",
+  "Ferrari_F50Crew_1995",
+  "Lamborghini_SestoElementoCrew_2012"
+ ]
+}

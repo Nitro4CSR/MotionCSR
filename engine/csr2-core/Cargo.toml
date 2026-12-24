@@ -1,0 +1,39 @@
+[package]
+name = "csr2-core"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[features]
+# Diagnostics only: also compile the portable-array lane kernels ("portable16"/"portable32") on
+# x86-64 and AArch64, which otherwise carry only their own SIMD kernels.
+portable-lanes = []
+# The built-in HTTPS client (ureq, rustls with ring, Mozilla's root certificates) instead of the curl
+# program, for the game data, the online cache and the update check: the Android app (no curl).
+builtin-http = ["dep:ureq", "dep:rustls"]
+
+[build-dependencies]
+embed-resource = "3"
+
+[dependencies]
+libm = "0.2.16"
+num_cpus = "1.17.0"
+rayon = "1.12.0"
+mimalloc = { version = "0.1", default-features = false }
+serde_json = { version = "1.0.151", features = ["float_roundtrip"] }
+# result cache compression (raw deflate with a preset dictionary; pure Rust)
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
+ureq = { version = "3", optional = true, default-features = false, features = ["rustls-no-provider", "rustls-webpki-roots", "gzip"] }
+rustls = { version = "0.23", optional = true, default-features = false, features = ["ring", "std", "tls12", "logging"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+
+[[bin]]
+name = "csr2-optimize"
+path = "src/bin/csr2_optimize.rs"
+
+[[bin]]
+name = "motion-csr"
+path = "src/bin/motion_csr.rs"

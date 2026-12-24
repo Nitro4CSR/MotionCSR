@@ -1,0 +1,31 @@
+# Motion CSR online result cache relay (Cloudflare Workers + D1). See README.md.
+name = "motion-csr-cache"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+# the relay's address: https://motion-csr-cache.<subdomain>.workers.dev (no custom domain, no preview URLs)
+workers_dev = true
+preview_urls = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "motion-csr-cache"
+# `npx wrangler d1 create motion-csr-cache` prints this id: paste it here.
+database_id = "9a6277ab-ed59-4e1c-a437-8ed742ed8bd7"
+
+[vars]
+# a result is served once this many different senders submitted exactly it; 1 (2026-12-21): at
+# once, as every client replays a served result exactly before it uses it and reports one that
+# does not reproduce, which withdraws it
+MIN_CONFIRMATIONS = "1"
+# submissions and reports per sender and UTC day
+SUBMISSIONS_PER_DAY = "200"
+# results nobody asked for in this many days are deleted (an old simulation version, changed car data)
+UNUSED_DAYS = "60"
+# unconfirmed results are deleted after this many days
+PENDING_DAYS = "14"
+
+# the daily clean-up (UTC)
+[triggers]
+crons = ["17 3 * * *"]
+
+# Secrets (not in this file): `npx wrangler secret put ADMIN_TOKEN` and `npx wrangler secret put CLIENT_SALT`.

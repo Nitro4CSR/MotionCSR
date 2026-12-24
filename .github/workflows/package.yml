@@ -1,0 +1,212 @@
+# Builds the release files of one version for every platform (2026-12-20).  Called by release.yml
+# (a release, version chosen by hand) and nightly.yml (every push, version automatic); not run on
+# its own.  The version is stamped into the programs (MOTION_CSR_VERSION, read by the launcher's
+# update check) and the Android app.
+#
+# Files (artifact "release-files"; the launcher's update check looks for these names,
+# engine/csr2-core/src/bin/motion_csr/updates.rs):
+#   MotionCSR-windows-x64.zip      MotionCSR.exe, optimize.exe (Intel/AMD 64-bit)
+#   MotionCSR-windows-arm64.zip    the same for ARM64 Windows (Snapdragon and other ARM PCs)
+#   MotionCSR-linux-x64.tar.gz     MotionCSR, optimize (x86_64, glibc 2.17+)
+#   MotionCSR-linux-arm64.tar.gz   the same for ARM64 Linux (aarch64, glibc 2.17+)
+#   MotionCSR-macos.zip            MotionCSR-macos, optimize-macos (Intel + Apple Silicon), Motion CSR.app
+#   MotionCSR-android-arm64.apk    Android 10+ phones and ARM tablets
+#   MotionCSR-android-x86_64.apk   Android 10+ emulators and x86 Chromebooks
+#   SHA256SUMS.txt
+#
+# Secrets: ANDROID_KEYSTORE_BASE64 (the app's signing key, base64; RELEASING.md) and, if the key
+# has another password than "android", ANDROID_KEYSTORE_PASSWORD.
+name: Package
+on:
+  workflow_call:
+    inputs:
+      version:
+        description: X.Y.Z or X.Y.Z-nightly.N
+        type: string
+        required: true
+permissions:
+  contents: read
+env:
+  MOTION_CSR_VERSION: ${{ inputs.version }}
+  CARGO_TERM_COLOR: never
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: engine
+      - name: Unit tests (curl and built-in HTTPS)
+        run: |
+          sh tools/release/test.sh
+          sh tools/release/test.sh --features builtin-http
+
+  windows:
+    needs: test
+    strategy:
+      matrix:
+        include:
+          - arch: x64
+            target: x86_64-pc-windows-msvc
+          # cross-compiled with the runner's MSVC ARM64 tools
+          - arch: arm64
+            target: aarch64-pc-windows-msvc
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: engine
+          key: ${{ matrix.target }}
+      - name: Build
+        working-directory: engine
+        run: cargo build --release --locked -p csr2-core --bin csr2-optimize --bin motion-csr --target ${{ matrix.target }}
+      - name: Package
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force pkg | Out-Null
+          Copy-Item engine/target/${{ matrix.target }}/release/motion-csr.exe pkg/MotionCSR.exe
+          Copy-Item engine/target/${{ matrix.target }}/release/csr2-optimize.exe pkg/optimize.exe
+          Compress-Archive -Path pkg/MotionCSR.exe, pkg/optimize.exe -DestinationPath MotionCSR-windows-${{ matrix.arch }}.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-${{ matrix.arch }}
+          path: MotionCSR-windows-${{ matrix.arch }}.zip
+          if-no-files-found: error
+
+  linux:
+    needs: test
+    strategy:
+      matrix:
+        include:
+          - arch: x64
+            target: x86_64-unknown-linux-gnu
+          - arch: arm64
+            target: aarch64-unknown-linux-gnu
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: engine
+          key: ${{ matrix.target }}
+      # cargo-zigbuild: binaries for glibc 2.17+, as build_motion_csr_linux.bat makes them; zig
+      # cross-compiles the ARM64 build
+      - name: Build
+        working-directory: engine
+        run: |
+          pip install ziglang cargo-zigbuild
+          cargo zigbuild --release --locked -p csr2-core --bin csr2-optimize --bin motion-csr --target ${{ matrix.target }}.2.17
+      - name: Package
+        run: |
+          mkdir pkg
+          install -m 755 engine/target/${{ matrix.target }}/release/motion-csr pkg/MotionCSR
+          install -m 755 engine/target/${{ matrix.target }}/release/csr2-optimize pkg/optimize
+          tar -czf MotionCSR-linux-${{ matrix.arch }}.tar.gz -C pkg --owner=0 --group=0 MotionCSR optimize
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-${{ matrix.arch }}
+          path: MotionCSR-linux-${{ matrix.arch }}.tar.gz
+          if-no-files-found: error
+
+  macos:
+    needs: test
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-apple-darwin, aarch64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: engine
+      # the same targets as build_motion_csr_macos.bat: Intel Macs from macOS 10.12, Apple Silicon
+      # from macOS 11, one universal program each
+      - name: Build
+        working-directory: engine
+        run: |
+          MACOSX_DEPLOYMENT_TARGET=10.12 CARGO_TARGET_X86_64_APPLE_DARWIN_RUSTFLAGS="-C link-arg=-Wl,-headerpad_max_install_names" \
+            cargo build --release --locked -p csr2-core --bin csr2-optimize --bin motion-csr --target x86_64-apple-darwin
+          MACOSX_DEPLOYMENT_TARGET=11.0 \
+            cargo build --release --locked -p csr2-core --bin csr2-optimize --bin motion-csr --target aarch64-apple-darwin
+      - name: Package
+        run: |
+          T=engine/target
+          python3 tools/macos_universal.py merge $T/x86_64-apple-darwin/release/motion-csr $T/aarch64-apple-darwin/release/motion-csr MotionCSR-macos
+          python3 tools/macos_universal.py merge $T/x86_64-apple-darwin/release/csr2-optimize $T/aarch64-apple-darwin/release/csr2-optimize optimize-macos
+          # ad-hoc signatures (no Apple developer certificate), as rcodesign makes them locally
+          codesign --force --sign - --identifier com.nitro4csr.motioncsr MotionCSR-macos
+          codesign --force --sign - --identifier com.nitro4csr.motioncsr.optimize optimize-macos
+          python3 tools/macos_universal.py zip MotionCSR-macos.zip MotionCSR-macos optimize-macos --app app_icon.icns
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: MotionCSR-macos.zip
+          if-no-files-found: error
+
+  android:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android, x86_64-linux-android
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: engine
+          cache-directories: engine/target-android
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Signing key
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE" ]; then
+            echo "::error::The secret ANDROID_KEYSTORE_BASE64 is missing (RELEASING.md): without the app's own key an update cannot install over the installed app."
+            exit 1
+          fi
+          printf '%s' "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/release.keystore"
+      - name: Build
+        env:
+          ANDROID_KEYSTORE: ${{ runner.temp }}/release.keystore
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD || 'android' }}
+        run: |
+          sh android/build_apk.sh "$MOTION_CSR_VERSION"
+          cp android/MotionCSR-arm64.apk MotionCSR-android-arm64.apk
+          cp android/MotionCSR-x86_64.apk MotionCSR-android-x86_64.apk
+      - name: Remove the signing key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.keystore"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: MotionCSR-android-*.apk
+          if-no-files-found: error
+
+  collect:
+    needs: [windows, linux, macos, android]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: files
+          merge-multiple: true
+      - name: Checksums
+        working-directory: files
+        run: sha256sum MotionCSR-* > SHA256SUMS.txt && cat SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-files
+          path: files/*
+          if-no-files-found: error

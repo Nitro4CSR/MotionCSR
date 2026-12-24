@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Motion CSR for Android (2026-11-19): the web launcher and the optimizer of the PC version,
+     shipped as native programs (lib/arm64-v8a/lib*.so, extracted so they can be started), run by
+     a foreground service on the launcher's port (motion_csr.json, default 4444), shown in a
+     full-screen WebView.  Built by android/build_apk.ps1 (no Gradle).
+     The theme (res/values/styles.xml) follows the system's light/dark mode, and with it the
+     WebView's prefers-color-scheme (the web UI's "Auto" theme); a mode change recreates the screen
+     (no uiMode in configChanges).  The launcher entries are activity-aliases, one per theme colour
+     pair (gen_icons.py writes them between the markers): the icon follows the web UI theme.  The
+     entry enabled here, and the app's own icon, is the neutral one (white logo on a dark tile):
+     HyperOS shows it in notifications. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.nitro4csr.motioncsr">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- updates: the app installs the update it downloaded (Updater.java, 2026-12-20) -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <application
+        android:label="Motion CSR"
+        android:icon="@mipmap/icon_default"
+        android:roundIcon="@mipmap/icon_default"
+        android:theme="@style/AppTheme"
+        android:extractNativeLibs="true"
+        android:usesCleartextTraffic="true"
+        android:allowBackup="false">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden" />
+        <receiver android:name=".Updater$Done" android:exported="false" />
+        <!-- ICON ALIASES (gen_icons.py) -->
+        <activity-alias
+            android:name=".IconDefault"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_default"
+            android:roundIcon="@mipmap/icon_default"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconNitroPinkLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_nitro_pink_light"
+            android:roundIcon="@mipmap/icon_nitro_pink_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconAmbitiousBlueLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_ambitious_blue_light"
+            android:roundIcon="@mipmap/icon_ambitious_blue_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconAmbitiousBlueDark"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_ambitious_blue_dark"
+            android:roundIcon="@mipmap/icon_ambitious_blue_dark"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconBonkRedLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_bonk_red_light"
+            android:roundIcon="@mipmap/icon_bonk_red_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconRaceGoldLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_race_gold_light"
+            android:roundIcon="@mipmap/icon_race_gold_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconRaceGoldDark"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_race_gold_dark"
+            android:roundIcon="@mipmap/icon_race_gold_dark"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconMonochromeLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_monochrome_light"
+            android:roundIcon="@mipmap/icon_monochrome_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconMonochromeDark"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_monochrome_dark"
+            android:roundIcon="@mipmap/icon_monochrome_dark"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconFeepsTurquoiseLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_feeps_turquoise_light"
+            android:roundIcon="@mipmap/icon_feeps_turquoise_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconFeepsTurquoiseDark"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_feeps_turquoise_dark"
+            android:roundIcon="@mipmap/icon_feeps_turquoise_dark"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconCrowBlackLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_crow_black_light"
+            android:roundIcon="@mipmap/icon_crow_black_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconCrowBlackDark"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_crow_black_dark"
+            android:roundIcon="@mipmap/icon_crow_black_dark"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconCaramelOrangeLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_caramel_orange_light"
+            android:roundIcon="@mipmap/icon_caramel_orange_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconHazardGreenLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_hazard_green_light"
+            android:roundIcon="@mipmap/icon_hazard_green_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconHazardGreenDark"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_hazard_green_dark"
+            android:roundIcon="@mipmap/icon_hazard_green_dark"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconSlowBrownLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_slow_brown_light"
+            android:roundIcon="@mipmap/icon_slow_brown_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconSlowBrownDark"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_slow_brown_dark"
+            android:roundIcon="@mipmap/icon_slow_brown_dark"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconChromeVioletLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_chrome_violet_light"
+            android:roundIcon="@mipmap/icon_chrome_violet_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconChromeVioletDark"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_chrome_violet_dark"
+            android:roundIcon="@mipmap/icon_chrome_violet_dark"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconToxicVioletLight"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_toxic_violet_light"
+            android:roundIcon="@mipmap/icon_toxic_violet_light"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconToxicVioletDark"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/icon_toxic_violet_dark"
+            android:roundIcon="@mipmap/icon_toxic_violet_dark"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <!-- /ICON ALIASES -->
+        <service
+            android:name=".ServerService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Local web server on 127.0.0.1 that answers CSR2 race optimization requests from apps on this device" />
+        </service>
+    </application>
+</manifest>

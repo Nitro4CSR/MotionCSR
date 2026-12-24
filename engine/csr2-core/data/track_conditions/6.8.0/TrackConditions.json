@@ -1,0 +1,27 @@
+{
+  "TrackConditions": {
+    "rain": {
+      "trackIntensities": {
+        "rain_1": { "index": 1, "trackEffectId": "effect_rain_verylow",  "trackConditionDebuffStatsId": "debuff_rain_1" },
+        "rain_2": { "index": 2, "trackEffectId": "effect_rain_low",      "trackConditionDebuffStatsId": "debuff_rain_2" },
+        "rain_3": { "index": 3, "trackEffectId": "effect_rain_moderate", "trackConditionDebuffStatsId": "debuff_rain_3" },
+        "rain_4": { "index": 4, "trackEffectId": "effect_rain_high",     "trackConditionDebuffStatsId": "debuff_rain_4" },
+        "rain_5": { "index": 5, "trackEffectId": "effect_rain_veryhigh", "trackConditionDebuffStatsId": "debuff_rain_5" }
+      },
+      "displayName": "TEXT_TRACK_CONDITION_DISPLAY_NAME_RAIN",
+      "eligibleHypermodIds": ["hm_body_rain", "hm_tyres_rain"],
+      "prefabPath": "Prefabs/LandingPage/LandingpagePowerSummaryListItem_Variants/LandingpagePowerSummaryListItem_WetTrack",
+      "spriteIconName": "Wet_Track_Icon",
+      "blueprintBgSpriteName": "Hypermod_Blueprint_Background_Wet_Track",
+      "hypermodBgSpriteIconName": "Wet_track_part_background",
+      "meterType": "Traction",
+      "screenFlashColor": "#0066FFFF",
+      "tractionMeterConfig": {
+        "variancePercent": 0.03,
+        "varianceInterval": 0.1,
+        "minFill": 0.22,
+        "highWheelSpinThreshold": 0.5
+      }
+    }
+  }
+}

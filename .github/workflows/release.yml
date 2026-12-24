@@ -1,0 +1,59 @@
+# Makes a release (2026-12-20): Actions > Release > Run workflow, choose the branch and enter the
+# version (X.Y.Z, newer than the last release).  Builds every platform (package.yml), tags the
+# commit vX.Y.Z and publishes the GitHub release, marked as the latest.  Motion CSR on the Stable
+# channel offers it from then on.  RELEASING.md describes it.
+name: Release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version (X.Y.Z, e.g. 1.2.0)
+        required: true
+        type: string
+concurrency:
+  group: release
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: v
+        env:
+          WANTED: ${{ inputs.version }}
+        run: echo "version=$(sh tools/release/version.sh release "$WANTED")" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: version
+    uses: ./.github/workflows/package.yml
+    with:
+      version: ${{ needs.version.outputs.version }}
+    secrets: inherit
+
+  publish:
+    needs: [version, build]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-files
+          path: files
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          sh tools/release/notes.sh release "$VERSION" > notes.md
+          gh release create "v$VERSION" files/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Motion CSR $VERSION" --notes-file notes.md --latest

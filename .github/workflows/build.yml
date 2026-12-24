@@ -1,0 +1,35 @@
+name: Rust build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: engine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Compile launcher and optimizer
+        run: cargo build --release --locked -p csr2-core --bin csr2-optimize --bin motion-csr
+      - name: Native unit tests
+        shell: bash
+        run: sh ../tools/release/test.sh
+      # builtin-http: the launcher's own HTTPS client (the Android app's build) instead of curl
+      - name: Native unit tests with the built-in HTTPS client
+        if: runner.os == 'Linux'
+        run: sh ../tools/release/test.sh --features builtin-http
+      # the lint gate runs on Linux; code behind cfg(windows) / cfg(target_os) is linted by the
+      # same rules but only compiled on its own platform
+      - name: Format and lint
+        if: runner.os == 'Linux'
+        run: |
+          cargo fmt --check
+          cargo clippy --release --locked -p csr2-core --all-targets -- -D warnings
+          cargo clippy --release --locked -p csr2-core --all-targets --features builtin-http -- -D warnings
