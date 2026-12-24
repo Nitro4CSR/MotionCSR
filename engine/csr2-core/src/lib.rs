@@ -13,7 +13,19 @@
 // * `manual_clamp`: `f32::clamp` keeps -0.0 and NaN and panics on bad bounds, where the
 //   `if x <= lo { lo } ...` / `x.min(hi).max(lo)` chains of the game code give +0.0, a bound, and
 //   never panic: not bit-identical.
+// * The rest are style lints of newer Rust versions (1.100: `needless_late_init`,
+//   `needless_range_loop`, `chunks_exact_to_as_chunks`, `map_or_identity`, `duplicated_attributes`)
+//   in the simulation files.  Those files are the engine fingerprint: a purely cosmetic edit would
+//   drop every cached result (2026-12-24).  `unknown_lints`: older versions do not know them all.
 #![allow(clippy::neg_cmp_op_on_partial_ord, clippy::manual_clamp)]
+#![allow(unknown_lints)]
+#![allow(
+    clippy::needless_late_init,
+    clippy::needless_range_loop,
+    clippy::chunks_exact_to_as_chunks,
+    clippy::map_or_identity,
+    clippy::duplicated_attributes
+)]
 
 pub mod animation_curve;
 pub mod build_domain;
